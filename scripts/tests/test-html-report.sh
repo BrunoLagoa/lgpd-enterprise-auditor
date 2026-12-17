@@ -72,7 +72,7 @@ else
     fail "exemplo desatualizado em relação ao modelo (rode scripts/update-generated.py)"
   fi
 
-  if data_block "$EXAMPLE" | grep -q '<'; then
+  if grep -q '<' <<< "$(data_block "$EXAMPLE")"; then
     fail "dados do exemplo sem o caractere '<' (usar \\u003c)"
   else
     ok "dados do exemplo sem o caractere '<' (usar \\u003c)"

@@ -6,6 +6,20 @@ O formato segue o padrão [Keep a Changelog](https://keepachangelog.com/pt-BR/1.
 
 ## [Não lançado]
 
+## [1.14.0] - 2026-12-17
+
+Base normativa sincronizada em dezembro/2026: guia final da ANPD sobre mecanismos de aferição de idade, novo cronograma de fiscalização do ECA Digital e relatórios de transparência dos Despachos Decisórios CD/ANPD nº 218/2026 e nº 226/2026.
+
+### Alterado
+- Aferição de idade: o Guia Orientativo da ANPD "Mecanismos de aferição de idade" (versão 3, publicado em 09/12/2026) substitui as orientações preliminares de março/2026 como referência técnica dos critérios do art. 24 do Decreto nº 12.880/2026. A ANPD o aprovou como solução não normativa, então ele continua sem fundamentar achado. Skill e módulo `eca-digital` passam a dizer que informar CPF ou RG sem evidência adicional é autodeclaração (Decreto, art. 2º, VII), que a inferência por comportamento só serve como camada complementar e que a dispensa do art. 22 do decreto alcança o recebimento do sinal de idade (`ECA-07` não se aplica). O modelo `age-assurance-checklist.md` ganha a seção 2.2, com os critérios do art. 24.
+- Cronograma de fiscalização do ECA Digital (Despacho Decisório CD/ANPD nº 218/2026, DOU 11/12/2026): adaptação até 17/03/2027 e fiscalização a partir de 18/03/2027, no lugar de novembro/2026 e janeiro/2027. Os deveres seguem exigíveis desde 17/03/2026.
+- Relatório semestral de transparência do ECA Digital: prazos de publicação passam a 1º/03 e 1º/09 (Despacho Decisório CD/ANPD nº 226/2026, DOU 16/12/2026), e o relatório do 2º semestre de 2026 vence em 01/03/2027. Pode sair junto do relatório anual do Marco Civil da Internet, com as obrigações de cada regime separadas.
+- `plataformas-digitais`: relatório anual de transparência do Marco Civil da Internet conforme a orientação preliminar do Despacho Decisório CD/ANPD nº 226/2026 — publica o provedor que intermedeia conteúdo de terceiros, inclusive por IA, e tem mais de cinco milhões de usuários ativos mensais no Brasil; primeiro relatório de 20/07 a 31/12/2026, até 01/03/2027; forma e conteúdo mínimo. Antes desse prazo, ou fora desses critérios, a falta do relatório não reprova `PD-10`.
+- Normas em monitoramento conferidas em 17/12/2026: o guia de aferição de idade sai da lista, por ter versão final; sem norma final das revisões das Res. CD/ANPD nº 1/2021 e nº 4/2023 (consulta encerrada em 30/11/2026) nem da Portaria ANPD nº 16/2021; Agenda Regulatória 2027-2028 ainda não aprovada; PL nº 2338/2023 com urgência aprovada e parecer preliminar de Plenário apresentado na Câmara em 16/12/2026, ainda sem votação de mérito.
+
+### Corrigido
+- `ECA-04` vale para conteúdo pornográfico ou vedado a menores por lei, que o art. 9º, §2º do ECA Digital chama de impróprio ou inadequado e o Decreto nº 12.880/2026 lista como proibido (art. 15, §1º). A redação anterior ("conteúdo impróprio a menores de 18 anos") permitia exigir verificação de idade a cada acesso de qualquer conteúdo impróprio pela classificação indicativa, com achado `CRITICO`, onde o decreto (art. 14) pede classificação indicativa, segurança por padrão e supervisão parental — avaliadas em `ECA-02`, `ECA-03` e `ECA-09`. O guia de aferição de idade da ANPD adota a mesma leitura. Skill, módulo, `children-adolescents.md`, manifesto, `/lgpd-eca-digital`, modelo de checklist e checklist de paridade seguem a regra.
+
 ## [1.13.1] - 2026-11-24
 
 Correções da reauditoria e da documentação do comando.
@@ -283,7 +297,8 @@ Mudanças motivadas pelo primeiro uso em projeto real e pela preparação para o
 - Comandos `lgpd-full-audit`, `lgpd-saas`, `lgpd-mobile`, `lgpd-ai-llm` e `lgpd-devsecops`.
 - READMEs em inglês e português e licença MIT.
 
-[Não lançado]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.13.1...HEAD
+[Não lançado]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.14.0...HEAD
+[1.14.0]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.13.1...v1.14.0
 [1.13.1]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.13.0...v1.13.1
 [1.13.0]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.12.0...v1.13.0
 [1.12.0]: https://github.com/BrunoLagoa/lgpd-enterprise-auditor/compare/v1.11.0...v1.12.0

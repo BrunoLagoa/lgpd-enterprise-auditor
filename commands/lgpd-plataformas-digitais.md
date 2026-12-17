@@ -4,7 +4,7 @@ description: Executa auditoria LGPD + deveres de plataformas digitais (Decretos 
 license: MIT
 metadata:
   author: BrunoCastro
-  version: "1.13.1"
+  version: "1.14.0"
 ---
 
 # LGPD + Plataformas Digitais (conteúdo de terceiros)

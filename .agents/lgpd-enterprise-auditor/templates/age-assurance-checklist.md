@@ -1,8 +1,8 @@
 # Checklist — aferição de idade (ECA Digital)
 
-Roteiro auditável de mecanismos confiáveis de aferição de idade, alinhado aos **arts. 9º a 15 e 24 da Lei nº 15.211/2025**, aos **arts. 14 a 27 do Decreto nº 12.880/2026**, às orientações preliminares da ANPD (março/2026) e ao Radar Tecnológico nº 5. Usar junto de [[eca-digital]].
+Roteiro auditável de mecanismos confiáveis de aferição de idade, alinhado aos **arts. 9º a 15 e 24 da Lei nº 15.211/2025**, aos **arts. 14 a 27 do Decreto nº 12.880/2026**, ao Guia Orientativo da ANPD "Mecanismos de aferição de idade" (versão 3, dez/2026, não vinculante) e ao Radar Tecnológico nº 5. Usar junto de [[eca-digital]].
 
-Regra de leitura: a **vedação expressa à autodeclaração** está no art. 9º, §1º e alcança serviços com conteúdo impróprio, inadequado ou proibido a menores de 18 anos, exigindo verificação **a cada acesso**. Nos demais serviços, a autodeclaração isolada não satisfaz os arts. 10, 12 e 14 nem os "esforços razoáveis" do art. 14, §5º da LGPD.
+Regra de leitura: a **vedação expressa à autodeclaração** está no art. 9º, §1º e alcança o conteúdo pornográfico ou vedado a menores por lei (art. 9º, §2º; lista do Decreto nº 12.880/2026, art. 15, §1º), exigindo verificação **a cada acesso**. Conteúdo só impróprio ou inadequado pela classificação indicativa segue o art. 14 do decreto — classificação indicativa, segurança por padrão e supervisão parental —, com aferição de idade proporcional ao risco. Informar CPF, RG ou outro documento sem evidência adicional de veracidade e titularidade é autodeclaração (Decreto, art. 2º, VII). Nos demais serviços, a autodeclaração isolada não satisfaz os arts. 10, 12 e 14 nem os "esforços razoáveis" do art. 14, §5º da LGPD.
 
 ## 1. Identificação de escopo
 | Item | Resposta | Evidência |
@@ -20,7 +20,8 @@ Se qualquer resposta indicar presença de menores ou categoria presumida, o rest
 | Requisito | Base | Status | Evidência |
 |---|---|---|---|
 | Existe mecanismo de aferição de idade | art. 10 | `CONFORME / PARCIAL / NAO_CONFORME` | |
-| Conteúdo impróprio/adulto: verificação confiável **a cada acesso**, sem autodeclaração | art. 9º, §1º | | |
+| Conteúdo pornográfico ou vedado a menores por lei: verificação confiável **a cada acesso**, sem autodeclaração | art. 9º, §§1º e 2º; Decreto, art. 15 | | |
+| Conteúdo só impróprio pela classificação indicativa: classificação indicativa, segurança por padrão e supervisão parental com bloqueio; aferição de idade proporcional ao risco | Decreto, art. 14 | | |
 | Conteúdo pornográfico: criação de conta por menores é impedida | art. 9º, §3º | | |
 | O mecanismo é proporcional, **auditável** e tecnicamente seguro | art. 12, I | | |
 | Há trilha técnica do resultado da aferição (log/atributo de conta) | art. 12, I | | |
@@ -28,7 +29,7 @@ Se qualquer resposta indicar presença de menores ou categoria presumida, o rest
 | Existe mecanismo **próprio** de bloqueio, independente da loja/SO | art. 14, par. único | | |
 | Há reavaliação diante de fundados indícios de conta infantil | art. 24, §3º | | |
 
-**Autodeclaração isolada = `NAO_CONFORME`.** Não aceitar checkbox "declaro ter mais de 18 anos" como evidência.
+**Autodeclaração isolada = `NAO_CONFORME`.** Não aceitar checkbox "declaro ter mais de 18 anos" nem número de CPF ou RG sem evidência adicional como evidência.
 
 ## 2.1 Lojas de aplicativos e sistemas operacionais (art. 12)
 Preencher apenas quando o auditado for provedor de loja de aplicações ou de sistema operacional de terminal.
@@ -40,6 +41,20 @@ Preencher apenas quando o auditado for provedor de loja de aplicações ou de si
 | **API segura de sinal de idade** aos provedores de aplicações, privacy by default | art. 12, III | | |
 | Minimização: vedado compartilhamento contínuo, automatizado e irrestrito | art. 12, §1º | | |
 | Download por menores exige consentimento do responsável, sem presunção por silêncio | art. 12, §2º | | |
+
+## 2.2 Critérios do mecanismo (Decreto nº 12.880/2026, art. 24)
+Os detalhes vêm do guia de aferição de idade da ANPD (dez/2026), que é referência não vinculante: a linha reprova pelo inciso do decreto, nunca pelo guia. A minimização e a eliminação de dados estão na seção 3; acessibilidade, contestação e taxa de erro, na seção 6.
+
+| Requisito | Base | Status | Evidência |
+|---|---|---|---|
+| Riscos do serviço e do próprio mecanismo avaliados e nível de risco definido; método proporcional a ele (verificação de idade para conteúdo proibido) | art. 24, I | | |
+| Testes de robustez contra burla e fraude antes e durante o uso, inclusive contornos ao alcance de menores | art. 24, II | | |
+| Estimativa facial: margem de segurança etária, resultado limítrofe ou inconclusivo leva a método mais robusto, prova de vivacidade e limite de tentativas | art. 24, II | | |
+| Verificação documental: autenticidade, integridade e validade do documento conferidas | art. 24, II | | |
+| Inferência por comportamento de uso só como camada complementar, nunca como método principal | art. 2º, V | | |
+| Só o atributo etário sai do sistema de aferição (token ou credencial verificável), sem data de nascimento exata nem identidade civil | arts. 24, III a VIII e 25, §1º | | |
+| Sistema de aferição separado dos de publicidade, perfilamento, personalização e treinamento de IA, com acesso restrito | art. 24, III a VIII; Lei nº 15.211/2025, art. 13 | | |
+| Informação clara ao usuário sobre o método, os dados usados, os agentes envolvidos e as consequências; registros das decisões sem biometria nem imagem de documento | art. 24, XI | | |
 
 ## 3. Minimização e finalidade
 | Requisito | Base | Status | Evidência |
@@ -86,7 +101,8 @@ Preencher apenas quando o auditado for provedor de loja de aplicações ou de si
 | Taxa de erro do mecanismo é medida e documentada | | |
 
 ## 7. Fecho de auditoria
-- Severidade sugerida para conteúdo adulto sem verificação a cada acesso (art. 9º, §1º): `CRITICO`.
+- Severidade sugerida para conteúdo pornográfico ou vedado a menores por lei sem verificação a cada acesso (art. 9º, §§1º e 2º): `CRITICO`.
+- Cronograma da ANPD: adaptação até 17/03/2027 e fiscalização a partir de 18/03/2027 (Despacho Decisório CD/ANPD nº 218/2026). Os deveres valem desde 17/03/2026; o cronograma nunca dispensa item.
 - Severidade sugerida para reuso indevido dos dados de aferição (art. 13): `ALTO`.
 - Lembrar da **responsabilidade solidária** de toda a cadeia digital (art. 15): loja, SO e aplicação respondem cada um por sua parte.
 - Fundamentação obrigatória: artigo do ECA Digital **+** art. 14 e art. 6º, I da LGPD.

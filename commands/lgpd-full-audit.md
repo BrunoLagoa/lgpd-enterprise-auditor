@@ -4,7 +4,7 @@ description: Executa auditoria LGPD completa (full_audit), com todos os módulos
 license: MIT
 metadata:
   author: BrunoCastro
-  version: "1.13.1"
+  version: "1.14.0"
 ---
 
 # LGPD Full Audit

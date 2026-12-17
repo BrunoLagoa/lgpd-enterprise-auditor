@@ -77,7 +77,7 @@ BAD_BASIS="$(awk -F'\t' '$7 != "ok" { print $1 }' "${TMP_DIR}/catalog.tsv" | tr 
 check "todo item cita o fundamento${BAD_BASIS:+ (${BAD_BASIS})}" test -z "$BAD_BASIS"
 BAD_DOMAIN=""
 while IFS=$'\t' read -r id domain _; do
-  printf "%s\n" "$DOMAIN_CODES" | grep -qxF -- "$domain" || BAD_DOMAIN="${BAD_DOMAIN}${id} "
+  grep -qxF -- "$domain" <<< "$DOMAIN_CODES" || BAD_DOMAIN="${BAD_DOMAIN}${id} "
 done < "${TMP_DIR}/catalog.tsv"
 check "domínio de cada item existe no mapa de core/scoring-engine.md${BAD_DOMAIN:+ (${BAD_DOMAIN})}" test -z "$BAD_DOMAIN"
 # Cada prefixo pertence a um único arquivo: é o que mantém a numeração estável.

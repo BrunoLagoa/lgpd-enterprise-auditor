@@ -4,7 +4,7 @@ description: Executa auditoria direcionada de LGPD + ECA Digital (Lei nº 15.211
 license: MIT
 metadata:
   author: BrunoCastro
-  version: "1.13.1"
+  version: "1.14.0"
 ---
 
 # LGPD + ECA Digital (público infantojuvenil)
@@ -41,7 +41,7 @@ Regras obrigatórias:
 - aplicar `.agents/lgpd-enterprise-auditor/legal/eca-digital.md` junto de `.agents/lgpd-enterprise-auditor/legal/children-adolescents.md`;
 - usar `.agents/lgpd-enterprise-auditor/templates/age-assurance-checklist.md` para a aferição de idade;
 - usar `.agents/lgpd-enterprise-auditor/templates/eca-transparency-report-template.md` quando o provedor superar 1 milhão de usuários menores;
-- tratar autodeclaração simples de idade como NAO_CONFORME (vedação expressa do art. 9º, §1º para conteúdo impróprio; insuficiência perante os arts. 10, 12 e 14 nos demais casos);
+- tratar autodeclaração simples de idade como NAO_CONFORME (vedação expressa do art. 9º, §1º para conteúdo pornográfico ou vedado a menores por lei, art. 9º, §2º; insuficiência perante os arts. 10, 12 e 14 nos demais casos); CPF ou RG informado sem evidência adicional é autodeclaração (Decreto nº 12.880/2026, art. 2º, VII);
 - verificar a modulação e a dispensa editorial do art. 39 antes de emitir achado;
 - não unificar os cortes etários: criança até 12 anos incompletos (LGPD art. 14), vinculação de conta até 16 anos (art. 24) e conteúdo impróprio a menores de 18 anos (art. 9º);
 - fundamentar cada achado no dispositivo do ECA Digital e no correlato da LGPD (art. 14 e/ou art. 6º);

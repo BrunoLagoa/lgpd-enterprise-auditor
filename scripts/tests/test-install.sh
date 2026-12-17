@@ -62,7 +62,7 @@ missing() { [[ ! -e "${CURRENT}/$1" ]]; }
 equals() { [[ "$1" == "$2" ]]; }
 contains() { grep -q -- "$2" "${CURRENT}/$1"; }
 not_contains() { ! grep -q -- "$2" "${CURRENT}/$1"; }
-first_line_matches() { head -n 1 "${CURRENT}/$1" | grep -q -- "$2"; }
+first_line_matches() { grep -q -- "$2" <<< "$(head -n 1 "${CURRENT}/$1")"; }
 project_untouched() { [[ "$(cat "${CURRENT}/app.txt")" == "keep" ]]; }
 
 echo "== install por ferramenta (sem skill)"

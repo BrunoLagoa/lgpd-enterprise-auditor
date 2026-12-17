@@ -140,8 +140,8 @@ Este framework usa como referência principal a **Lei Geral de Proteção de Dad
 
 - **Texto oficial (Planalto):** [Lei nº 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
 - **Órgão regulador:** [ANPD](https://www.gov.br/anpd/) — desde a **Lei nº 15.352/2026**, denominada **Agência** Nacional de Proteção de Dados e submetida ao regime das agências reguladoras da Lei nº 13.848/2019 (art. 55-A da LGPD).
-- **Norma correlata:** [ECA Digital — Lei nº 15.211/2025](https://www.gov.br/anpd/pt-br/assuntos/eca-digital), em vigor desde 17/03/2026, regulamentada pelo Decreto nº 12.880/2026 e fiscalizada pela ANPD; os prazos do relatório semestral de transparência seguem o Despacho Decisório CD/ANPD nº 122/2026, e o enquadramento segue o Guia Orientativo da ANPD sobre o escopo da lei (versão 1.0, 28/10/2026).
-- **Plataformas digitais:** [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm) (atualiza a regulamentação do Marco Civil da Internet — dever de cuidado, notificação e remoção, anúncios, guarda de registros de acesso) e [Decreto nº 12.976/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12976.htm) (proteção de mulheres na internet), em vigor desde 20/07/2026 e fiscalizados pela ANPD.
+- **Norma correlata:** [ECA Digital — Lei nº 15.211/2025](https://www.gov.br/anpd/pt-br/assuntos/eca-digital), em vigor desde 17/03/2026, regulamentada pelo Decreto nº 12.880/2026 e fiscalizada pela ANPD; os prazos do relatório semestral de transparência seguem os Despachos Decisórios CD/ANPD nº 122/2026 e nº 226/2026, o enquadramento segue o Guia Orientativo da ANPD sobre o escopo da lei (versão 1.0, 28/10/2026) e a aferição de idade é avaliada com o Guia Orientativo sobre mecanismos de aferição de idade (versão 3, dez/2026) como referência. A fiscalização da aferição de idade começa em 18/03/2027 (Despacho Decisório CD/ANPD nº 218/2026), o que não suspende a vigência da lei.
+- **Plataformas digitais:** [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm) (atualiza a regulamentação do Marco Civil da Internet — dever de cuidado, notificação e remoção, anúncios, guarda de registros de acesso) e [Decreto nº 12.976/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12976.htm) (proteção de mulheres na internet), em vigor desde 20/07/2026 e fiscalizados pela ANPD; o relatório anual de transparência segue a orientação preliminar do Despacho Decisório CD/ANPD nº 226/2026 (primeiro relatório até 01/03/2027).
 
 Regulamentos da ANPD considerados pelo framework:
 
@@ -159,7 +159,7 @@ Regulamentos da ANPD considerados pelo framework:
 
 | Item | Valor |
 |------|--------|
-| Última sincronização | `2026-11` |
+| Última sincronização | `2026-12` |
 
 ## Como o projeto está organizado
 

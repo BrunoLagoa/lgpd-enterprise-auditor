@@ -11,6 +11,7 @@ Referências de artigo verificadas no texto oficial (Planalto, consulta em 2026-
 - **Lei nº 12.965/2014 — Marco Civil da Internet (MCI)**: arts. 10 e 11 (guarda e disponibilização de registros, lei brasileira), art. 12 (sanções), art. 15 (guarda de registros de acesso a aplicações por 6 meses), art. 16 (vedação de guarda excessiva) e art. 19 (responsabilidade por conteúdo de terceiro).
 - **Decreto nº 12.975/2026** (20/05/2026, DOU 21/05/2026; vigência em **20/07/2026**) — altera o Decreto nº 8.771/2016, cria o Capítulo III-A ("Da responsabilidade dos provedores de aplicações de internet", arts. 16-A a 16-P), o art. 15-A (porta lógica), o art. 19-A (competência da ANPD) e o art. 20-A (termos de uso e transparência).
 - **Decreto nº 12.976/2026** (20/05/2026, DOU 21/05/2026; vigência em **20/07/2026**) — diretrizes para a proteção de mulheres na internet e o enfrentamento da violência contra mulheres em ambiente digital.
+- **Despacho Decisório CD/ANPD nº 226/2026** (DOU 16/12/2026) — orientação preliminar, até regulamentação específica, sobre o relatório anual de transparência (Decreto nº 8.771/2016, arts. 16-A, I, "b", 3 e 20-A, III): quem publica, período, prazo, forma e conteúdo mínimo (seção 6).
 - Competência: a ANPD regula, fiscaliza e apura infrações quanto aos direitos dos usuários e aos deveres dos provedores de aplicações, em especial os dos arts. 16-A a 16-P, nos termos do MCI (arts. 10 a 12), da LGPD e do ECA Digital (Decreto nº 8.771/2016, art. 19-A; Decreto nº 12.976/2026, art. 14).
 
 Nas citações deste módulo, "art. 16-X" refere-se ao Decreto nº 8.771/2016 com a redação do Decreto nº 12.975/2026; "Dec. 12.976, art. X" refere-se ao Decreto nº 12.976/2026.
@@ -67,6 +68,8 @@ A guarda dos registros de acesso por 6 meses é avaliada **uma única vez**, no 
 ### 6. Termos de uso e transparência (art. 20-A)
 - Termos e condições de uso que abranjam, necessariamente: **sistema de notificações**, **devido processo** e **relatórios anuais de transparência** sobre notificações extrajudiciais, anúncios e impulsionamentos.
 - Regras publicadas e revisadas periodicamente, de forma transparente e acessível (§1º). A autorregulação voltada a padrões técnicos e de governança é elemento de comprovação de boa-fé (§2º).
+- **Relatório anual de transparência** (Despacho Decisório CD/ANPD nº 226/2026, orientação preliminar até regulamentação específica): nesta etapa, publica o relatório o provedor que, ao mesmo tempo, intermedeia conteúdo gerado por terceiros, inclusive por aplicações baseadas em IA, e tem **mais de cinco milhões de usuários ativos mensais no Brasil**, sozinho ou somado a serviços do mesmo grupo econômico. O primeiro relatório cobre **20/07 a 31/12/2026** (recomenda-se incluir 01/01 a 19/07/2026 quando houver dados sistematizados) e sai **até 01/03/2027**; os seguintes cobrem o ano civil e saem até 1º/03 do ano seguinte.
+- Forma: documento único e datado, em português, de fácil localização no site, com dados agregados, sem dados pessoais nem informação que identifique usuários, notificantes ou vítimas, e cópia enviada à ANPD no ato da publicação. Conteúdo mínimo: métodos e resultados da gestão de riscos; notificações extrajudiciais por canal, categoria de notificante e tipo de conteúdo, com o desfecho, a proporção entre remoções e manutenções e as contestações e decisões revistas; dados agregados sobre os conteúdos do art. 16-B, inclusive contas moderadas e conteúdos removidos sem notificação; anúncios e impulsionamentos recusados na contratação ou removidos depois de publicados, e notificações de anúncios enganosos, abusivos ou fraudulentos com o desfecho; e a metodologia de contagem e a base das proporções. Pode sair num documento único com o relatório semestral do ECA Digital, desde que as obrigações de cada regime apareçam separadas — ver [[eca-digital]].
 
 ### 7. Proteção de mulheres no ambiente digital (Decreto nº 12.976/2026)
 - **Dever de cuidado**: falha sistêmica na indisponibilização imediata de crimes ou atos ilícitos contra mulheres em razão da condição do sexo feminino (Dec. 12.976, art. 4º), com os mesmos critérios de comprovação do art. 16-B, §1º.
@@ -113,8 +116,10 @@ Itens do catálogo (regras em `core/scoring-engine.md`, "Catálogo de itens"): a
 | `PD-15` | IA que gera ou altera imagem ou som de pessoas: há salvaguardas técnicas e procedimentais que identifiquem e bloqueiem conteúdo íntimo de terceiro? | 17 | `ALTO` | `CRITICO` se a funcionalidade gerar ou modificar conteúdo íntimo de terceiro | `TECNICO` | Decreto nº 12.976/2026, arts. 9º e 10; LGPD arts. 11 e 46 |
 | `PD-16` | O conteúdo criminoso notificado (exceto crimes contra a honra) é indisponibilizado, com manutenção só em dúvida razoável, fundamentada e comunicada ao notificante? | 17 | `ALTO` | — | `TECNICO` | Decreto nº 8.771/2016, art. 16-G; LGPD art. 6º, VIII |
 
+Relatório anual em `PD-10`: até 01/03/2027 nenhum relatório anual está vencido; depois disso, a publicação só é exigida do provedor que cumpre os dois critérios do Despacho Decisório CD/ANPD nº 226/2026 (seção 6). Fora desses casos, a falta do relatório publicado não reprova `PD-10`.
+
 ## Critérios de evidência
-- políticas de moderação, termos de uso versionados e relatórios anuais de transparência publicados;
+- políticas de moderação, termos de uso versionados e relatórios anuais de transparência publicados, com a cópia enviada à ANPD;
 - fluxo e registros do canal de denúncia (confirmação, decisão fundamentada, contestação) com métricas de prazo;
 - documentação de gestão de riscos sistêmicos e das medidas técnicas de prevenção (classificadores, hash matching, detecção de redes artificiais);
 - política de aceite de anúncios e base de dados de anúncios/anunciantes com retenção de 1 ano;
@@ -138,7 +143,7 @@ Itens do catálogo (regras em `core/scoring-engine.md`, "Catálogo de itens"): a
 - Ausência de representante legal pessoa jurídica no País (art. 16-A, I): `MEDIO`.
 - Ausência de guarda por 1 ano das informações de anúncios (art. 16-M) ou publicidade não identificável (art. 16-N, §2º): `MEDIO`.
 - Guarda sem porta lógica (art. 15-A) ou retenção de registros além do prazo sem base (MCI art. 16; LGPD art. 6º, III): `MEDIO`.
-- Termos de uso sem os elementos do art. 20-A ou ausência de relatório anual de transparência: `MEDIO`.
+- Termos de uso sem os elementos do art. 20-A ou ausência do relatório anual de transparência quando exigido (Despacho Decisório CD/ANPD nº 226/2026): `MEDIO`.
 - Ausência de procedimento de encaminhamento ao Poder Público (art. 16-H; Dec. 12.976, art. 13): `MEDIO`.
 - Ausência de mecanismo contra uso abusivo das notificações (art. 16-F): `MEDIO`.
 - Ausência do aviso do Ligue 180 no espaço de notificação (Dec. 12.976, art. 5º, §1º): `BAIXO`.
@@ -152,6 +157,7 @@ A situação das normas em monitoramento, com a data da última conferência, es
 - forma de notificação e contestação, prazos de remoção e resposta, legitimados e prazo de contestação (art. 16-D, parágrafo único; Dec. 12.976, art. 5º, §3º). Até lá, valem os prazos transitórios do Dec. 12.976, art. 12;
 - marcação digital para bloqueio automático de reenvio de conteúdo íntimo (Dec. 12.976, art. 7º, §4º) e parâmetros das salvaguardas de IA (art. 10). A remoção de toda a aplicação e a vedação do art. 9º já são exigíveis;
 - critérios diferenciados por porte e risco (art. 16-P) e forma de acesso às informações de anúncios (art. 16-M, parágrafo único);
+- regulamentação específica do relatório anual de transparência (art. 20-A, III). Até lá, vale a orientação preliminar do Despacho Decisório CD/ANPD nº 226/2026 (seção 6);
 - ato do MJSP sobre a forma de encaminhamento de autoria e materialidade ao Poder Público (art. 16-H, parágrafo único; Dec. 12.976, art. 13, parágrafo único).
 
 ## Relação com outros módulos
